@@ -1,0 +1,30 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Kotlin compiler cache
+.kotlin/
+
+# Release outputs (aab / mapping.txt)
+/app/release/
+
+# Signing keys
+*.jks
+*.keystore
+keystore.properties
+
+# Android Studio per-machine settings
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml

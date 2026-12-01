@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 起動直後（Compose の描画前）に見えるウィンドウ背景。ui/theme/Color.kt の background と揃える -->
+    <color name="window_background">#FFECECE9</color>
+</resources>
