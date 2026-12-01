@@ -1,12 +1,12 @@
 ---
-title: Easy Mine Sweeper プライバシーポリシー / Privacy Policy
+title: Quick Mine Sweeper プライバシーポリシー / Privacy Policy
 ---
 
 # プライバシーポリシー
 
 最終更新日: 2026年12月1日
 
-本プライバシーポリシーは、Androidアプリ「Easy Mine Sweeper」（以下「本アプリ」）における利用者情報の取り扱いについて定めるものです。
+本プライバシーポリシーは、Androidアプリ「Quick Mine Sweeper」（以下「本アプリ」）における利用者情報の取り扱いについて定めるものです。
 
 ## 1. 収集する情報
 
@@ -52,7 +52,7 @@ title: Easy Mine Sweeper プライバシーポリシー / Privacy Policy
 
 Last updated: December 1, 2026
 
-This Privacy Policy describes how the Android app "Easy Mine Sweeper" (the "App") handles user information.
+This Privacy Policy describes how the Android app "Quick Mine Sweeper" (the "App") handles user information.
 
 ## 1. Information We Collect
 
